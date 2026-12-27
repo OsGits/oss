@@ -1,0 +1,23 @@
+{
+  "name": "macapi",
+  "version": "1.0.0",
+  "updatedAt": "2026-12-27",
+  "apis": [
+    {
+      "id": 1,
+      "channel": "影库",
+      "name": "量子资源",
+      "type": "maccms",
+      "url": "https://lzzyapi.com/api.php/provide/vod/",
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "channel": "午夜",
+      "name": "",
+      "type": "maccms",
+      "url": "",
+      "enabled": false
+    }
+  ]
+}
