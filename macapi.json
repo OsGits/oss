@@ -9,7 +9,8 @@
       "name": "量子资源",
       "type": "maccms",
       "url": "https://lzzyapi.com/api.php/provide/vod/",
-      "enabled": true
+      "enabled": true,
+      "blockTypeIds": [3,35,36]
     },
     {
       "id": 2,
@@ -17,7 +18,8 @@
       "name": "",
       "type": "maccms",
       "url": "",
-      "enabled": false
+      "enabled": false,
+      "blockTypeIds": []
     }
   ]
 }
