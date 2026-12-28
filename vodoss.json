@@ -1,6 +1,6 @@
 {
   "versionCode": 100,
-  "versionName": "2.12.27185255",
-  "notice": "1. 新增影库手势切换与分类筛选\n2. 优化图片加载与卡片显示效果\n3. 修复已知问题",
+  "versionName": "2.12.28210320",
+  "notice": "1. 修复播放页全屏功能\n2. 优化播放页的的功能性\n3. 修复首页切换按钮问题",
   "downloadUrl": "https://osgits.github.io/oss/vodoss.apk"
 }
