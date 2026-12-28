@@ -1,6 +1,6 @@
 {
   "versionCode": 100,
-  "versionName": "2.12.28210320",
-  "notice": "1. 修复播放页全屏功能\n2. 优化播放页的的功能性\n3. 修复首页切换按钮问题",
+  "versionName": "2.12.28230705",
+  "notice": "1. 完善午夜内容\n2. 修复播放器返回按钮BUG\n3. 针对App提示语增加优化",
   "downloadUrl": "https://osgits.github.io/oss/vodoss.apk"
 }
