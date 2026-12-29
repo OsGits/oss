@@ -1,6 +1,6 @@
 {
-    "versionName": "2.12.130040",
+    "versionName": "2.12.29191650",
     "versionCode": 100,
-    "notes": "已知BUG修复",
-    "apkUrl": "https://pan.cnp.cc/d/Download/App/Ai.2.12.130040.apk"
+    "notes": "界面重构建，暂停Ai使用Token的扣除，修复已知重大Bug问题！",
+    "apkUrl": "http://pan.cnp.cc/d/Download/App/vodoss.apk"
 }
