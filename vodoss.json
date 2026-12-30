@@ -1,6 +1,6 @@
 {
   "versionCode": 100,
-  "versionName": "2.12.29191650",
-  "notice": "1. 取消Ai引擎Token扣除方案\n2. 优先展示模型获取的数据内容\n3. 修复已知的不个性化BUG问题",
+  "versionName": "2.12.30210850",
+  "notice": "1. 设定午夜引擎增加密钥访问\n2. Ai对话增加特定模型密钥访问\n3. 修复已知的不个性化BUG问题",
   "downloadUrl": "http://pan.cnp.cc/d/Download/App/vodoss.apk"
 }
