@@ -1,6 +1,6 @@
 {
   "versionCode": 100,
-  "versionName": "2.12.30210850",
-  "notice": "1. 设定午夜引擎增加密钥访问\n2. Ai对话增加特定模型密钥访问\n3. 修复已知的不个性化BUG问题",
+  "versionName": "2.12.31230255",
+  "notice": "1. 播放器功能性调整\n2. 修复部分手机采用虚拟按键的问题\n3. 增加启动前的引擎检查\n4.修复已知BUG",
   "downloadUrl": "http://pan.cnp.cc/d/Download/App/vodoss.apk"
 }
