@@ -1,6 +1,6 @@
 {
   "versionCode": 100,
-  "versionName": "2.12.31230255",
-  "notice": "1. 播放器功能性调整\n2. 修复部分手机采用虚拟按键的问题\n3. 增加启动前的引擎检查\n4.修复已知BUG",
-  "downloadUrl": "http://pan.cnp.cc/d/Download/App/vodoss.apk"
+  "versionName": "3.01.01213355",
+  "notice": "1. 优化播放器问题\n2. 调整影库内容根据模型机制更新\n3. Ai模型Xvideo升级为2.2版本\n4. 修复与云端对接的不良问题",
+  "downloadUrl": "https://osgits.github.io/oss/vodoss.apk"
 }
